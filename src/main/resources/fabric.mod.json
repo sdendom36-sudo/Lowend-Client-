@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "lowend",
+  "version": "${version}",
+  "name": "LowEnd Client",
+  "description": "Performance measurement and tuning for low-end PCs.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.lowend.client.LowEndClient"] },
+  "depends": { "fabricloader": ">=0.16.9", "minecraft": "1.21.4", "java": ">=21", "fabric-api": "*" },
+  "recommends": { "sodium": "*", "lithium": "*", "ferritecore": "*", "immediatelyfast": "*", "entityculling": "*", "dynamic_fps": "*" }
+}
